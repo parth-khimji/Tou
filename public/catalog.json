@@ -1,0 +1,193 @@
+{
+  "regions": {
+    "wahiba": {
+      "image": "wahiba-sands.jpg",
+      "name": ["Wahiba Sands", "رمال وهيبة"],
+      "tag": ["Golden dunes", "كثبان ذهبية"],
+      "description": ["Endless golden dunes, quiet desert nights and the warmth of Bedouin hospitality.", "كثبان ذهبية ممتدة، وليالٍ صحراوية هادئة، ودفء الضيافة البدوية."]
+    },
+    "damaniyat": {
+      "image": "damaniyat.jpg",
+      "name": ["Damaniyat Islands", "جزر الديمانيات"],
+      "tag": ["Turquoise waters", "مياه فيروزية"],
+      "description": ["A protected marine reserve of clear lagoons, coral gardens and abundant sea life.", "محمية بحرية تضم مياهًا صافية وحدائق مرجانية وحياة بحرية متنوعة."]
+    },
+    "salalah": {
+      "image": "salalah.jpg",
+      "name": ["Salalah", "صلالة"],
+      "tag": ["Southern Oman", "جنوب عُمان"],
+      "description": ["Lush valleys, dramatic coastlines and the ancient fragrance of frankincense.", "أودية خضراء وسواحل خلابة وعبق اللبان العريق."]
+    }
+  },
+  "tours": [
+    {
+      "id": "wahiba-overnight",
+      "region": "wahiba",
+      "category": "culture",
+      "price": 65,
+      "maxGuests": 12,
+      "image": "wahiba-sands.jpg",
+      "title": ["A night beneath desert stars", "ليلة تحت نجوم الصحراء"],
+      "description": ["Watch the sunset over the dunes, share a traditional dinner and sleep under the vast desert sky.", "شاهد غروب الشمس فوق الكثبان، واستمتع بعشاء تقليدي، وقضِّ ليلتك تحت سماء الصحراء."],
+      "duration": ["2 days · 1 night", "يومان · ليلة واحدة"],
+      "level": ["Relaxed", "مريح"],
+      "meeting": ["Bidiyah visitor meeting point", "نقطة التجمع في بدية"],
+      "includes": [
+        ["Desert camp accommodation", "الإقامة في مخيم صحراوي"],
+        ["Dinner and breakfast", "العشاء والإفطار"],
+        ["Local desert guide", "مرشد صحراوي محلي"],
+        ["Sunset dune walk and stargazing", "مشي على الكثبان عند الغروب ومراقبة النجوم"]
+      ]
+    },
+    {
+      "id": "wahiba-safari",
+      "region": "wahiba",
+      "category": "adventure",
+      "price": 35,
+      "maxGuests": 12,
+      "image": "wahiba-safari.jpg",
+      "title": ["Golden dunes desert safari", "سفاري الكثبان الذهبية"],
+      "description": ["Ride across the sweeping dunes in a 4×4, try sandboarding and pause for Omani coffee.", "انطلق بسيارة دفع رباعي عبر الكثبان، وجرّب التزلج على الرمال، واستمتع بالقهوة العُمانية."],
+      "duration": ["4 hours", "٤ ساعات"],
+      "level": ["Moderate", "متوسط"],
+      "meeting": ["Bidiyah visitor meeting point", "نقطة التجمع في بدية"],
+      "includes": [
+        ["Experienced 4×4 driver", "سائق دفع رباعي ذو خبرة"],
+        ["Sandboarding equipment", "معدات التزلج على الرمال"],
+        ["Omani coffee and dates", "قهوة عُمانية وتمور"],
+        ["Drinking water", "مياه الشرب"]
+      ]
+    },
+    {
+      "id": "wahiba-camel",
+      "region": "wahiba",
+      "category": "nature",
+      "price": 22,
+      "maxGuests": 10,
+      "image": "wahiba-camels.jpg",
+      "title": ["Sunrise camel journey", "رحلة الجمال عند الشروق"],
+      "description": ["Follow the gentle rhythm of camels as the first light touches the sands of Wahiba.", "سر على إيقاع الجمال الهادئ مع أول خيوط الضوء التي تلامس رمال وهيبة."],
+      "duration": ["2 hours", "ساعتان"],
+      "level": ["Relaxed", "مريح"],
+      "meeting": ["Al Wasil, Wahiba Sands", "الواصل، رمال وهيبة"],
+      "includes": [
+        ["Guided camel ride", "ركوب الجمال برفقة مرشد"],
+        ["Safety briefing", "إرشادات السلامة"],
+        ["Light breakfast", "إفطار خفيف"]
+      ]
+    },
+    {
+      "id": "damaniyat-snorkel",
+      "region": "damaniyat",
+      "category": "nature",
+      "price": 38,
+      "maxGuests": 12,
+      "image": "damaniyat-snorkel.jpg",
+      "title": ["Discover the Damaniyat reefs", "اكتشف شعاب الديمانيات"],
+      "description": ["Snorkel among colourful fish and coral reefs with a guide who knows these protected waters.", "مارس الغطس السطحي بين الأسماك الملونة والشعاب المرجانية برفقة مرشد يعرف هذه المياه المحمية."],
+      "duration": ["5 hours", "٥ ساعات"],
+      "level": ["Moderate", "متوسط"],
+      "meeting": ["Al Sawadi boat departure point", "نقطة انطلاق القوارب في السوادي"],
+      "includes": [
+        ["Return boat trip", "رحلة ذهاب وعودة بالقارب"],
+        ["Snorkelling equipment and life jacket", "معدات الغطس السطحي وسترة النجاة"],
+        ["Reserve permit", "تصريح دخول المحمية"],
+        ["Lunch and refreshments", "الغداء والمرطبات"]
+      ]
+    },
+    {
+      "id": "damaniyat-dive",
+      "region": "damaniyat",
+      "category": "adventure",
+      "price": 75,
+      "maxGuests": 8,
+      "image": "damaniyat-tour.jpg",
+      "title": ["Two dives in the blue", "غوصتان في أعماق البحر"],
+      "description": ["Explore two dive sites with a professional dive leader. Open Water certification is required.", "استكشف موقعين للغوص مع قائد غوص محترف. يلزم الحصول على شهادة الغوص في المياه المفتوحة."],
+      "duration": ["6 hours", "٦ ساعات"],
+      "level": ["Certified divers", "للغواصين المعتمدين"],
+      "meeting": ["Al Sawadi boat departure point", "نقطة انطلاق القوارب في السوادي"],
+      "includes": [
+        ["Two guided dives", "غوصتان برفقة مرشد"],
+        ["Full scuba equipment", "معدات غوص كاملة"],
+        ["Boat transfer and reserve permit", "النقل بالقارب وتصريح المحمية"],
+        ["Lunch and drinking water", "الغداء ومياه الشرب"]
+      ]
+    },
+    {
+      "id": "damaniyat-cruise",
+      "region": "damaniyat",
+      "category": "culture",
+      "price": 30,
+      "maxGuests": 12,
+      "image": "damaniyat.jpg",
+      "title": ["Island waters boat escape", "رحلة بحرية بين الجزر"],
+      "description": ["Cruise around the islands, look for dolphins and seabirds, and relax on the turquoise sea.", "أبحر حول الجزر، وراقب الدلافين والطيور البحرية، واسترخِ فوق مياه البحر الفيروزية."],
+      "duration": ["4 hours", "٤ ساعات"],
+      "level": ["Relaxed", "مريح"],
+      "meeting": ["Al Sawadi boat departure point", "نقطة انطلاق القوارب في السوادي"],
+      "includes": [
+        ["Boat cruise and captain", "رحلة بحرية مع قبطان"],
+        ["Life jackets", "سترات النجاة"],
+        ["Reserve permit", "تصريح دخول المحمية"],
+        ["Snacks and refreshments", "وجبات خفيفة ومرطبات"]
+      ]
+    },
+    {
+      "id": "salalah-darbat",
+      "region": "salalah",
+      "category": "nature",
+      "price": 40,
+      "maxGuests": 12,
+      "image": "salalah-waterfall.jpg",
+      "title": ["The green valleys of Wadi Darbat", "أودية وادي دربات الخضراء"],
+      "description": ["Wander through Dhofar's green landscapes, visit Wadi Darbat and enjoy a leisurely boat ride.", "تجوّل في مناظر ظفار الخضراء، وزُر وادي دربات، واستمتع برحلة هادئة بالقارب."],
+      "duration": ["7 hours", "٧ ساعات"],
+      "level": ["Relaxed", "مريح"],
+      "meeting": ["Salalah city centre", "وسط مدينة صلالة"],
+      "includes": [
+        ["Local guide and return transport", "مرشد محلي ونقل ذهابًا وعودة"],
+        ["Wadi Darbat boat ride", "رحلة بالقارب في وادي دربات"],
+        ["Lunch and drinking water", "الغداء ومياه الشرب"],
+        ["Visit to Taqah", "زيارة طاقة"]
+      ]
+    },
+    {
+      "id": "salalah-coast",
+      "region": "salalah",
+      "category": "adventure",
+      "price": 32,
+      "maxGuests": 12,
+      "image": "salalah-mughsail.jpg",
+      "title": ["Mughsail coast and mountain trails", "ساحل المغسيل ومسارات الجبال"],
+      "description": ["Hike scenic mountain paths, breathe in the sea air and discover the blowholes of Mughsail.", "امشِ في مسارات جبلية ذات مناظر خلابة، واستنشق نسيم البحر، واكتشف فوارات المغسيل."],
+      "duration": ["6 hours", "٦ ساعات"],
+      "level": ["Moderate", "متوسط"],
+      "meeting": ["Salalah city centre", "وسط مدينة صلالة"],
+      "includes": [
+        ["Guided coastal and mountain hike", "مشي برفقة مرشد على الساحل والجبال"],
+        ["Return transport from Salalah", "نقل ذهابًا وعودة من صلالة"],
+        ["Picnic lunch and water", "وجبة غداء خفيفة ومياه"]
+      ]
+    },
+    {
+      "id": "salalah-heritage",
+      "region": "salalah",
+      "category": "culture",
+      "price": 28,
+      "maxGuests": 15,
+      "image": "salalah-heritage.jpg",
+      "title": ["Salalah's frankincense heritage", "تراث اللبان في صلالة"],
+      "description": ["Discover the stories of Al Baleed, browse Al Haffa souq and follow the history of frankincense.", "اكتشف حكايات البليد، وتجوّل في سوق الحافة، وتعرّف على تاريخ اللبان."],
+      "duration": ["4 hours", "٤ ساعات"],
+      "level": ["Relaxed", "مريح"],
+      "meeting": ["Al Baleed Archaeological Park, Salalah", "حديقة البليد الأثرية، صلالة"],
+      "includes": [
+        ["Heritage guide", "مرشد تراثي"],
+        ["Museum admission", "رسوم دخول المتحف"],
+        ["Local transport", "النقل المحلي"],
+        ["Omani coffee and dates", "قهوة عُمانية وتمور"]
+      ]
+    }
+  ]
+}

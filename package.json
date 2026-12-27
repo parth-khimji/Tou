@@ -1,0 +1,14 @@
+{
+  "name": "oman-journeys",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual Oman tourism website with persistent bookings and an administrator portal.",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "admin:reset": "node --disable-warning=ExperimentalWarning scripts/reset-admin.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

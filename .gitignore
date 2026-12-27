@@ -1,0 +1,9 @@
+node_modules/
+data/
+.env
+.env.*
+bootstrap-admin.json
+*.sqlite
+*.sqlite-*
+*.zip
+initial-admin-credentials.txt

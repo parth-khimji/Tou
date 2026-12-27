@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102e29">
+<meta name="description" content="Discover Oman with tours and activities in Wahiba Sands, the Damaniyat Islands and Salalah.">
+
+<title>Oman Journeys | Desert, islands and the green south</title>
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/images/wahiba-sands.jpg">
+<link rel="stylesheet" href="/styles.css">
+<script src="/shared.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<header class="site-header" id="header">
+ <div class="header-inner">
+  <a href="#home" class="brand" data-i18n-aria-label="home" aria-label="Oman Journeys home"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M10 31c8-12 13-12 20-5 4 3 6 1 9-2M10 36c9-8 17-5 28-8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="brand">Oman Journeys</span></a>
+  <nav class="main-nav" id="mainNav" data-i18n-aria-label="mainNav" aria-label="Main navigation">
+   <a href="#destinations" data-i18n="navDestinations">Destinations</a>
+   <a href="#tours" data-i18n="navTours">Tours &amp; activities</a>
+   <a href="#gallery" data-i18n="navGallery">Gallery</a>
+   <a href="#plan" data-i18n="navPlan">Plan your trip</a>
+  </nav>
+  <div class="preferences">
+<div class="currency" role="group" data-i18n-aria-label="currencyLabel" aria-label="Choose currency">
+<button type="button" data-currency="OMR" class="active" aria-pressed="true">OMR</button>
+<button type="button" data-currency="USD" aria-pressed="false">USD</button>
+</div>
+<button type="button" class="language" data-language>العربية</button>
+</div>
+  <a class="button header-cta" href="#tours"><span data-i18n="navBook">Find your journey</span><span class="arrow" aria-hidden="true">↗</span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n-aria-label="menu" aria-label="Toggle navigation menu"><span></span><span></span></button>
+ </div>
+</header>
+
+<main id="main">
+ <section class="hero" id="home" aria-labelledby="heroHeading">
+  <div class="hero-slides" id="heroSlides">
+   <img class="hero-slide active" src="/images/wahiba-sands.jpg" alt="" fetchpriority="high">
+   <img class="hero-slide" src="/images/damaniyat.jpg" alt="" loading="eager">
+   <img class="hero-slide" src="/images/salalah.jpg" alt="" loading="eager">
+  </div>
+  <div class="hero-overlay"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="container hero-content">
+   <p class="eyebrow light"><span class="small-line"></span><span data-i18n="heroEyebrow">Discover the beauty of Oman</span></p>
+   <h1 id="heroHeading"><span data-i18n="heroTitle1">Where every journey</span><em data-i18n="heroTitle2">becomes a story.</em></h1>
+   <p class="hero-description" data-i18n="heroText">From the silence of golden dunes to the colours of the sea, discover an Oman that stays with you long after you return home.</p>
+   <div class="hero-actions">
+    <a href="#tours" class="button button-gold"><span data-i18n="exploreTours">Explore our tours</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a href="#destinations" class="hero-link"><span class="circle-icon" aria-hidden="true">↓</span><span data-i18n="watchDestinations">Discover the destinations</span></a>
+   </div>
+  </div>
+  <div class="hero-bottom container">
+   <div class="hero-location"><span class="location-dot"></span><span id="heroLocation"></span></div>
+   <div class="slide-controls" id="slideControls"></div>
+  </div>
+ </section>
+
+ <div class="container finder-wrap">
+  <form class="finder" id="finder">
+   <div class="finder-heading"><span aria-hidden="true">✧</span><span data-i18n="finderTitle">Your next adventure starts here</span></div>
+   <div class="finder-fields">
+    <label><span data-i18n="destination">Destination</span><select id="finderRegion"></select></label>
+    <label><span data-i18n="activity">Activity type</span><select id="finderCategory"></select></label>
+    <label><span data-i18n="travelDate">Travel date</span><input type="date" id="finderDate"></label>
+    <button class="button button-dark" type="submit"><span data-i18n="findTours">Find tours</span><span class="arrow" aria-hidden="true">→</span></button>
+   </div>
+   <p class="form-error finder-error" id="finderError" role="alert" hidden></p>
+  </form>
+ </div>
+
+ <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+ <section class="section container" id="destinations">
+  <div class="section-heading reveal">
+   <div><p class="eyebrow" data-i18n="introEyebrow">Three landscapes. One unforgettable country.</p><h2><span data-i18n="destTitle1">A different side of</span> <em data-i18n="destTitle2">extraordinary.</em></h2></div>
+   <p data-i18n="destText">Wake to the desert sun, dive into turquoise waters, or wander through the green south. Choose the Oman you want to experience.</p>
+  </div>
+  <div class="destinations" id="destinationGrid"></div>
+ </section>
+
+ <section class="section tours-section" id="tours">
+  <div class="container">
+   <div class="section-heading reveal">
+    <div><p class="eyebrow" data-i18n="toursEyebrow">Made for curious travellers</p><h2><span data-i18n="toursTitle1">Experiences worth</span> <em data-i18n="toursTitle2">travelling for.</em></h2></div>
+    <p data-i18n="toursText">Thoughtfully guided experiences, from a few hours away to a night under the stars.</p>
+   </div>
+   <div class="tour-toolbar">
+    <div class="filter-tabs" id="filterTabs" role="group" data-i18n-aria-label="destination" aria-label="Destination"></div>
+    <button type="button" class="saved-filter" id="savedFilter" aria-pressed="false"><span aria-hidden="true">♡</span><span data-i18n="savedOnly">Saved tours</span><span class="count" id="savedCount">0</span></button>
+   </div>
+   <div class="tour-tools">
+    <label class="search-field"><span aria-hidden="true">⌕</span><input type="search" id="tourSearch" data-i18n-placeholder="searchTours" data-i18n-aria-label="searchTours" placeholder="Search tours and activities" aria-label="Search tours and activities"></label>
+    <div class="tool-right">
+     <select id="categoryFilter" data-i18n-aria-label="activity" aria-label="Activity type"></select>
+     <select id="sortTours" data-i18n-aria-label="sortLabel" aria-label="Sort tours"></select>
+    </div>
+   </div>
+   <p class="results" id="tourResults" aria-live="polite"></p>
+   <div class="tour-grid" id="tourGrid"><p data-i18n="loading">Loading…</p></div>
+  </div>
+ </section>
+
+ <section class="section container" id="gallery">
+  <div class="section-heading reveal">
+   <div><p class="eyebrow" data-i18n="galleryEyebrow">A glimpse of Oman</p><h2><span data-i18n="galleryTitle1">Scenes that speak</span> <em data-i18n="galleryTitle2">for themselves.</em></h2></div>
+   <p data-i18n="galleryText">Take a closer look at the places waiting for you.</p>
+  </div>
+  <div class="gallery" id="galleryGrid"></div>
+ </section>
+
+ <section class="plan-section section" id="plan">
+  <div class="container plan-grid">
+   <div class="reveal">
+    <p class="eyebrow" data-i18n="planEyebrow">Travel with ease</p>
+    <h2><span data-i18n="planTitle1">Less planning.</span><br><em data-i18n="planTitle2">More discovering.</em></h2>
+    <ol class="steps">
+     <li><span>01</span><div><h3 data-i18n="step1">Choose your experience</h3><p data-i18n="step1Text">Explore our destinations and find the tour that suits your pace and interests.</p></div></li>
+     <li><span>02</span><div><h3 data-i18n="step2">Send your booking request</h3><p data-i18n="step2Text">Select your date and group size, then share your contact details. You will receive a booking reference immediately.</p></div></li>
+     <li><span>03</span><div><h3 data-i18n="step3">We confirm your journey</h3><p data-i18n="step3Text">Our team will contact you to confirm availability and meeting details. Pay on arrival after your booking is confirmed.</p></div></li>
+    </ol>
+   </div>
+   <div class="faq reveal">
+    <h3 class="faq-title" data-i18n="faqTitle">Before you go</h3>
+    <details open><summary data-i18n="faq1">When is my booking confirmed?</summary><p data-i18n="faq1a">Your submission is a booking request. Our team contacts you by email or phone to confirm availability. Keep your booking reference for any questions.</p></details>
+    <details><summary data-i18n="faq2">How do I pay?</summary><p data-i18n="faq2a">No online payment is collected. Pay on arrival once our team has confirmed your booking. All prices are per person.</p></details>
+    <details><summary data-i18n="faq3">What should I bring?</summary><p data-i18n="faq3a">Bring comfortable clothing, sun protection and a reusable water bottle. For island trips, bring swimwear and a towel. Mention any accessibility needs or dietary requirements in your booking notes.</p></details>
+    <details><summary data-i18n="faq4">Can I change or cancel my trip?</summary><p data-i18n="faq4a">Contact our team using the reply to your booking confirmation and quote your reference. Island trips depend on sea and weather conditions; we will contact you if a trip needs to be rescheduled.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section class="cta">
+  <img src="/images/wahiba-dunes.jpg" alt="" loading="lazy" data-alternate="/images/wahiba-sands.jpg">
+  <div class="cta-overlay"></div>
+  <div class="container cta-content reveal">
+   <p class="eyebrow light" data-i18n="heroLocation">Sultanate of Oman</p>
+   <h2 data-i18n="ctaTitle">Oman is calling.</h2>
+   <p data-i18n="ctaText">Your next great memory is closer than you think.</p>
+   <a class="button button-gold" href="#tours"><span data-i18n="exploreTours">Explore our tours</span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+ </section>
+</main>
+
+<footer class="footer">
+ <div class="container">
+  <div class="footer-top">
+   <div><a href="#home" class="brand"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M10 31c8-12 13-12 20-5 4 3 6 1 9-2M10 36c9-8 17-5 28-8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="brand">Oman Journeys</span></a><p data-i18n="footerText">Desert, sea and the green south. Discover Oman at your own pace.</p></div>
+   <nav data-i18n-aria-label="mainNav" aria-label="Main navigation">
+    <a href="#destinations" data-i18n="navDestinations">Destinations</a>
+    <a href="#tours" data-i18n="navTours">Tours &amp; activities</a>
+    <a href="#gallery" data-i18n="navGallery">Gallery</a>
+    <a href="#plan" data-i18n="navPlan">Plan your trip</a>
+   </nav>
+   <div class="footer-secondary">
+    <a href="/admin" data-i18n="adminPortal">Admin portal</a>
+    <button type="button" data-info="credits" data-i18n="photoCredits">Photo credits</button>
+    <button type="button" data-info="privacy" data-i18n="privacy">Privacy</button>
+   </div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> <span data-i18n="brand">Oman Journeys</span>. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="exchange">Currency conversion: 1 OMR = 2.6008 USD</span></div>
+ </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" data-i18n-aria-label="backTop" aria-label="Back to top">↑</button>
+<dialog id="detailDialog" class="modal detail-modal" aria-labelledby="detailTitle"></dialog>
+<dialog id="bookingDialog" class="modal booking-modal" aria-labelledby="bookingTitle"></dialog>
+<dialog id="infoDialog" class="modal info-modal" aria-labelledby="infoTitle"></dialog>
+<dialog id="lightbox" class="modal lightbox" aria-labelledby="lightboxTitle"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
